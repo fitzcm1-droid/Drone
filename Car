@@ -1,0 +1,31 @@
+public class Car {
+
+   private String gas;
+   private String brake;
+   
+      public void setGas(String string1) {
+      gas = string1;
+   }
+   
+   public void setBrake(String string2) {
+      brake = string2;
+   }
+   
+   public String getGas() {
+      return gas;
+   }
+   
+   public String getBrake() {
+      return brake;
+   }
+
+Car stay = new Car("Finish");
+System.out.println(stay);
+
+   public void print() {
+      System.out.println("Direction " + gas);
+      System.out.println("Turn " + brake);
+      System.out.println(gas.compareTo(brake));
+      System.out.println(gas.equals(brake));
+   }
+}
